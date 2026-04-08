@@ -1,0 +1,643 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260408203333TZ2SEO</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260408203333CJ98P8</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Escapa de la gráfica</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc1</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1775671656057</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>576c2a2f-a13c-4840-81f3-2ae8c1c239c6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Escapa de la gráfica. Descripción de la SdA</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Escapa de la gráfica. Descripción de la SdA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Escapa de la gráfica. Descripción de la SdA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>576c2a2f-a13c-4840-81f3-2ae8c1c239c6</odePageId>
+      <odeBlockId>block-1775671934029-0rwyqoh9q</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>576c2a2f-a13c-4840-81f3-2ae8c1c239c6</odePageId>
+          <odeBlockId>block-1775671934029-0rwyqoh9q</odeBlockId>
+          <odeIdeviceId>idevice-1775671934025-i6s0erg9s</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><strong>"ESCAPA DE LA GRÁFICA" DESCRIPCIÓN DE LA SDA</strong> </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">En esta situación de aprendizaje que titularemos “Escapa de la gráfica” (y que a partir de este momento denominaremos SdA), el alumno de 4º de ESO, Matemáticas opción A, trabajará las funciones polinómicas (lineales, afines, cuadráticas y de grado mayor que dos) mediante la interpretación y análisis de sus representaciones gráficas, aplicando los conocimientos adquiridos para resolver retos. progresivos.</span></span></p>
+<p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Como producto final, el alumno participará en un breakout digital diseñado por el docente, en el que deberá superar distintas pruebas matemáticas relacionadas con funciones para “desbloquear” una secuencia final. Previamente, el alumno elaborará una infografía interactiva como apoyo visual y síntesis de los contenidos trabajados, que le servirá tanto como recurso de estudio como elemento de consulta durante la actividad final.</span></span></p>
+<p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">La SdA está diseñada para un grupo de 20 estudiantes con baja motivación hacia el trabajo académico, por lo que se prioriza una metodología activa, tareas concretas y alcanzables, y el uso de herramientas digitales sencillas, fomentando la participación, el trabajo cooperativo y la aplicación práctica de los contenidos matemáticos.</span></span></p>
+<p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><strong>ETAPA, NIVEL Y MATERIA</strong> </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"></span></span></p>
+<ul>
+<li><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Etapa educativa: Educación Secundaria Obligatoria</span></span></li>
+<li><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Nivel: 4º ESO </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"></span></span></li>
+<li><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Materia: Matemáticas (opción A)</span></span><br /> </li>
+</ul>
+<p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><strong>AGRUPAMIENTOS Y ORGANIZACIÓN ESPACIAL (DUA)</strong> </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Se emplearán distintos tipos de agrupamiento para favorecer la inclusión y la participación:</span></span></p>
+<ul>
+<li><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Trabajo individual: análisis básico de gráficas y resolución guiada de ejercicios.</span></span></li>
+<li><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Trabajo en parejas: elaboración de la infografía interactiva.</span></span></li>
+<li><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Trabajo en pequeño grupo (preferiblemente 4 estudiantes): resolución colaborativa del breakout.</span></span></li>
+<li><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Trabajo en gran grupo: Puesta en común para comentar errores frecuentes y estrategias.</span></span></li>
+</ul>
+<p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">La organización espacial combinará los agrupamientos del aula ordinaria con el uso puntual del aula TIC o dispositivos digitales.</span></span></p>
+<p> </p>
+<p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><strong>TEMPORALIZACIÓN</strong> </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Duración estimada: 6 sesiones de 55 minutos</span></span></p>
+<ul>
+<li><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Sesiones 1–2: repaso y trabajo guiado de funciones lineales y afines. </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"></span></span></li>
+<li><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Sesiones 3–4: funciones cuadráticas y de grado mayor que dos. </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"></span></span></li>
+<li><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Sesión 5: elaboración de la infografía interactiva. </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"></span></span></li>
+<li><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Sesión 6: realización del breakout final y reflexión conjunta.</span></span><br /> </li>
+</ul>
+<p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><strong>PRODUCTOS DEL ALUMNADO</strong> </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">El alumnado desarrollará los siguientes productos digitales:</span></span></p>
+<p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">1. Infografía </span></span></p>
+<p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Contendrá información acerca de los distintos tipos de funciones polinómicas, características básicas, ejemplos gráficos. </span></span><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Incluirá elementos gráficos. </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"></span></span></p>
+<p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">2. Breakout digital (producto final)</span></span></p>
+<p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Actividad gamificada basada en la resolución de retos matemáticos relacionados con funciones. </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Se realizará en pequeños grupos, fomentando la cooperación y la toma de decisiones conjuntas.</span></span><br /> </p>
+<p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><strong>HERRAMIENTAS TECNOLÓGICAS</strong> </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"></span></span></p>
+<p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Para el profesorado:  </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"></span></span></p>
+<ul>
+<li><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">eXeLearning (diseño y publicación del REA). </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"></span></span></li>
+<li><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Herramienta de creación de breakouts (Genially, Google Forms u otra similar).</span></span><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"></span></span></li>
+</ul>
+<p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Para el alumnado:  </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"></span></span></p>
+<ul>
+<li><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Preferiblemente Canva para la realización de la infografía. </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"></span></span></li>
+<li><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Preferiblemente GeoGebra para la realización de las gráficas. </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"></span></span><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"></span></span></li>
+</ul>
+<p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Recursos complementarios:  </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"></span></span></p>
+<ul>
+<li><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Banco de recursos educativos abiertos. </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"></span></span></li>
+<li><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Vídeos educativos seleccionados como por ejemplo tutoriales o canales de divulgación matemática.</span></span></li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775671934025-i6s0erg9s","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><strong>\"ESCAPA DE LA GRÁFICA\" DESCRIPCIÓN DE LA SDA</strong> </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">En esta situación de aprendizaje que titularemos “Escapa de la gráfica” (y que a partir de este momento denominaremos SdA), el alumno de 4º de ESO, Matemáticas opción A, trabajará las funciones polinómicas (lineales, afines, cuadráticas y de grado mayor que dos) mediante la interpretación y análisis de sus representaciones gráficas, aplicando los conocimientos adquiridos para resolver retos. progresivos.</span></span></p>\n<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Como producto final, el alumno participará en un breakout digital diseñado por el docente, en el que deberá superar distintas pruebas matemáticas relacionadas con funciones para “desbloquear” una secuencia final. Previamente, el alumno elaborará una infografía interactiva como apoyo visual y síntesis de los contenidos trabajados, que le servirá tanto como recurso de estudio como elemento de consulta durante la actividad final.</span></span></p>\n<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">La SdA está diseñada para un grupo de 20 estudiantes con baja motivación hacia el trabajo académico, por lo que se prioriza una metodología activa, tareas concretas y alcanzables, y el uso de herramientas digitales sencillas, fomentando la participación, el trabajo cooperativo y la aplicación práctica de los contenidos matemáticos.</span></span></p>\n<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><strong>ETAPA, NIVEL Y MATERIA</strong> </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"></span></span></p>\n<ul>\n<li><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Etapa educativa: Educación Secundaria Obligatoria</span></span></li>\n<li><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Nivel: 4º ESO </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"></span></span></li>\n<li><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Materia: Matemáticas (opción A)</span></span><br /> </li>\n</ul>\n<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><strong>AGRUPAMIENTOS Y ORGANIZACIÓN ESPACIAL (DUA)</strong> </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Se emplearán distintos tipos de agrupamiento para favorecer la inclusión y la participación:</span></span></p>\n<ul>\n<li><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Trabajo individual: análisis básico de gráficas y resolución guiada de ejercicios.</span></span></li>\n<li><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Trabajo en parejas: elaboración de la infografía interactiva.</span></span></li>\n<li><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Trabajo en pequeño grupo (preferiblemente 4 estudiantes): resolución colaborativa del breakout.</span></span></li>\n<li><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Trabajo en gran grupo: Puesta en común para comentar errores frecuentes y estrategias.</span></span></li>\n</ul>\n<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">La organización espacial combinará los agrupamientos del aula ordinaria con el uso puntual del aula TIC o dispositivos digitales.</span></span></p>\n<p> </p>\n<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><strong>TEMPORALIZACIÓN</strong> </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Duración estimada: 6 sesiones de 55 minutos</span></span></p>\n<ul>\n<li><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Sesiones 1–2: repaso y trabajo guiado de funciones lineales y afines. </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"></span></span></li>\n<li><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Sesiones 3–4: funciones cuadráticas y de grado mayor que dos. </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"></span></span></li>\n<li><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Sesión 5: elaboración de la infografía interactiva. </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"></span></span></li>\n<li><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Sesión 6: realización del breakout final y reflexión conjunta.</span></span><br /> </li>\n</ul>\n<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><strong>PRODUCTOS DEL ALUMNADO</strong> </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">El alumnado desarrollará los siguientes productos digitales:</span></span></p>\n<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">1. Infografía </span></span></p>\n<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Contendrá información acerca de los distintos tipos de funciones polinómicas, características básicas, ejemplos gráficos. </span></span><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Incluirá elementos gráficos. </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"></span></span></p>\n<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">2. Breakout digital (producto final)</span></span></p>\n<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Actividad gamificada basada en la resolución de retos matemáticos relacionados con funciones. </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Se realizará en pequeños grupos, fomentando la cooperación y la toma de decisiones conjuntas.</span></span><br /> </p>\n<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><strong>HERRAMIENTAS TECNOLÓGICAS</strong> </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"></span></span></p>\n<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Para el profesorado:  </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"></span></span></p>\n<ul>\n<li><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">eXeLearning (diseño y publicación del REA). </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"></span></span></li>\n<li><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Herramienta de creación de breakouts (Genially, Google Forms u otra similar).</span></span><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"></span></span></li>\n</ul>\n<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Para el alumnado:  </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"></span></span></p>\n<ul>\n<li><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Preferiblemente Canva para la realización de la infografía. </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"></span></span></li>\n<li><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Preferiblemente GeoGebra para la realización de las gráficas. </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"></span></span><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"></span></span></li>\n</ul>\n<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Recursos complementarios:  </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"></span></span></p>\n<ul>\n<li><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Banco de recursos educativos abiertos. </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"></span></span></li>\n<li><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Vídeos educativos seleccionados como por ejemplo tutoriales o canales de divulgación matemática.</span></span></li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1775672210928-l530qhlof</odePageId>
+  <odeParentPageId>576c2a2f-a13c-4840-81f3-2ae8c1c239c6</odeParentPageId>
+  <pageName>Intención educativa</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Intención educativa</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1775672210928-l530qhlof</odePageId>
+      <odeBlockId>block-1775672213159-wh0yxn0yd</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1775672210928-l530qhlof</odePageId>
+          <odeBlockId>block-1775672213159-wh0yxn0yd</odeBlockId>
+          <odeIdeviceId>idevice-1775672213157-zesnrlbnc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>JUSTIFICACIÓN</strong></p>
+<p>Esta situación de aprendizaje se plantea con el objetivo de mejorar la comprensión de las funciones polinómicas a través de un enfoque práctico y visual, favoreciendo que el alumnado interprete gráficas y relacione distintos registros de representación matemática.</p>
+<p><strong>IMPACTO ESPERADO</strong></p>
+<p>Se espera un impacto positivo en la motivación del alumnado, especialmente en un grupo con baja disposición inicial hacia el trabajo académico, al introducir elementos de gamificación y trabajo cooperativo. Asimismo, se promueve el desarrollo de la competencia digital mediante el uso responsable y significativo de herramientas tecnológicas.</p>
+<p><strong>RELACIÓN CON LOS ODS Y LOS RETOS DEL SIGLO XXI</strong><br /></p>
+<p>La SdA se relaciona principalmente con los siguientes Objetivos de Desarrollo Sostenible:</p>
+<ul>
+<li>ODS 4: Educación de calidad, fomentando metodologías activas y el uso de recursos digitales accesibles.<br /></li>
+<li>ODS 9: Industria, innovación e infraestructura, mediante el uso de herramientas digitales para la creación de contenidos.<br /></li>
+<li>ODS 12: Producción y consumo responsables, promoviendo el uso sostenible y consciente de la tecnología.<br /></li>
+</ul>
+<p>Asimismo, se trabajan retos del siglo XXI como la competencia digital, el pensamiento crítico, el trabajo colaborativo y la resolución de problemas.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775672213157-zesnrlbnc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>JUSTIFICACIÓN</strong></p>\n<p>Esta situación de aprendizaje se plantea con el objetivo de mejorar la comprensión de las funciones polinómicas a través de un enfoque práctico y visual, favoreciendo que el alumnado interprete gráficas y relacione distintos registros de representación matemática.</p>\n<p><strong>IMPACTO ESPERADO</strong></p>\n<p>Se espera un impacto positivo en la motivación del alumnado, especialmente en un grupo con baja disposición inicial hacia el trabajo académico, al introducir elementos de gamificación y trabajo cooperativo. Asimismo, se promueve el desarrollo de la competencia digital mediante el uso responsable y significativo de herramientas tecnológicas.</p>\n<p><strong>RELACIÓN CON LOS ODS Y LOS RETOS DEL SIGLO XXI</strong><br /></p>\n<p>La SdA se relaciona principalmente con los siguientes Objetivos de Desarrollo Sostenible:</p>\n<ul>\n<li>ODS 4: Educación de calidad, fomentando metodologías activas y el uso de recursos digitales accesibles.<br /></li>\n<li>ODS 9: Industria, innovación e infraestructura, mediante el uso de herramientas digitales para la creación de contenidos.<br /></li>\n<li>ODS 12: Producción y consumo responsables, promoviendo el uso sostenible y consciente de la tecnología.<br /></li>\n</ul>\n<p>Asimismo, se trabajan retos del siglo XXI como la competencia digital, el pensamiento crítico, el trabajo colaborativo y la resolución de problemas.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1775672245512-byerlq3dg</odePageId>
+  <odeParentPageId>576c2a2f-a13c-4840-81f3-2ae8c1c239c6</odeParentPageId>
+  <pageName>Elementos curriculares</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Elementos curriculares</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1775672245512-byerlq3dg</odePageId>
+      <odeBlockId>block-1775672247794-llcl908dh</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1775672245512-byerlq3dg</odePageId>
+          <odeBlockId>block-1775672247794-llcl908dh</odeBlockId>
+          <odeIdeviceId>idevice-1775672247792-a9iggsh2n</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>COMPETENCIAS CLAVE (PERFIL DE SALIDA)</strong><br /></p>
+<ul>
+<li>Competencia matemática y competencia en ciencia, tecnología e ingeniería (STEM).<br /></li>
+<li>Competencia digital.<br /></li>
+<li>Competencia personal, social y de aprender a aprender.<br /></li>
+<li>Competencia en comunicación lingüística (uso del lenguaje matemático).<br /> </li>
+</ul>
+<p><strong>COMPETENCIAS ESPECÍFICAS DE MATEMÁTICAS</strong><br /></p>
+<ul>
+<li>Interpretar y analizar funciones a partir de sus representaciones gráficas.<br /></li>
+<li>Relacionar expresiones algebraicas con su comportamiento gráfico.<br /></li>
+<li>Resolver problemas matemáticos contextualizados utilizando distintos registros de representación.<br /> </li>
+</ul>
+<p><strong>SABERES BÁSICOS</strong><br /></p>
+<ul>
+<li>Funciones lineales y afines: pendiente, ordenada en el origen e interpretación gráfica.<br /></li>
+<li>Funciones cuadráticas: forma general, concavidad, vértice y cortes con los ejes.<br /></li>
+<li>Funciones de grado mayor que dos: interpretación cualitativa de la gráfica.<br /></li>
+<li>Relación entre ecuación y gráfica.<br /></li>
+<li>Uso de herramientas digitales para la representación de funciones.<br /> </li>
+</ul>
+<p><strong>CRITERIOS DE EVALUACIÓN</strong><br /></p>
+<ul>
+<li>Interpretar correctamente gráficas de funciones polinómicas.<br /></li>
+<li>Identificar las características principales de una función a partir de su gráfica.<br /></li>
+<li>Utilizar herramientas digitales para representar y analizar funciones.<br /></li>
+<li>Participar activamente en tareas cooperativas y en el producto final propuesto.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775672247792-a9iggsh2n","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>COMPETENCIAS CLAVE (PERFIL DE SALIDA)</strong><br /></p>\n<ul>\n<li>Competencia matemática y competencia en ciencia, tecnología e ingeniería (STEM).<br /></li>\n<li>Competencia digital.<br /></li>\n<li>Competencia personal, social y de aprender a aprender.<br /></li>\n<li>Competencia en comunicación lingüística (uso del lenguaje matemático).<br /> </li>\n</ul>\n<p><strong>COMPETENCIAS ESPECÍFICAS DE MATEMÁTICAS</strong><br /></p>\n<ul>\n<li>Interpretar y analizar funciones a partir de sus representaciones gráficas.<br /></li>\n<li>Relacionar expresiones algebraicas con su comportamiento gráfico.<br /></li>\n<li>Resolver problemas matemáticos contextualizados utilizando distintos registros de representación.<br /> </li>\n</ul>\n<p><strong>SABERES BÁSICOS</strong><br /></p>\n<ul>\n<li>Funciones lineales y afines: pendiente, ordenada en el origen e interpretación gráfica.<br /></li>\n<li>Funciones cuadráticas: forma general, concavidad, vértice y cortes con los ejes.<br /></li>\n<li>Funciones de grado mayor que dos: interpretación cualitativa de la gráfica.<br /></li>\n<li>Relación entre ecuación y gráfica.<br /></li>\n<li>Uso de herramientas digitales para la representación de funciones.<br /> </li>\n</ul>\n<p><strong>CRITERIOS DE EVALUACIÓN</strong><br /></p>\n<ul>\n<li>Interpretar correctamente gráficas de funciones polinómicas.<br /></li>\n<li>Identificar las características principales de una función a partir de su gráfica.<br /></li>\n<li>Utilizar herramientas digitales para representar y analizar funciones.<br /></li>\n<li>Participar activamente en tareas cooperativas y en el producto final propuesto.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1775672299844-io76oaxka</odePageId>
+  <odeParentPageId>576c2a2f-a13c-4840-81f3-2ae8c1c239c6</odeParentPageId>
+  <pageName>Metodologías activas</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metodologías activas</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1775672299844-io76oaxka</odePageId>
+      <odeBlockId>block-1775672300875-lk4aiowjb</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1775672299844-io76oaxka</odePageId>
+          <odeBlockId>block-1775672300875-lk4aiowjb</odeBlockId>
+          <odeIdeviceId>idevice-1775672300874-at1zrpn2e</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La situación de aprendizaje se basa principalmente en el Aprendizaje Basado en Retos, incorporando elementos de gamificación mediante el uso de un breakout digital. Estas metodologías favorecen la implicación del alumnado, el trabajo cooperativo y la aplicación práctica de los contenidos matemáticos.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775672300874-at1zrpn2e","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La situación de aprendizaje se basa principalmente en el Aprendizaje Basado en Retos, incorporando elementos de gamificación mediante el uso de un breakout digital. Estas metodologías favorecen la implicación del alumnado, el trabajo cooperativo y la aplicación práctica de los contenidos matemáticos.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1775672321159-z95doqtbh</odePageId>
+  <odeParentPageId>576c2a2f-a13c-4840-81f3-2ae8c1c239c6</odeParentPageId>
+  <pageName>Vinculación con proyectos y programas del centro</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Vinculación con proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1775672321159-z95doqtbh</odePageId>
+      <odeBlockId>block-1775672322763-59iwkua8t</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1775672321159-z95doqtbh</odePageId>
+          <odeBlockId>block-1775672322763-59iwkua8t</odeBlockId>
+          <odeIdeviceId>idevice-1775672322761-pbkhovrj4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La SdA “Escapa de la gráfica” se vincula con el Plan de Digitalización del Centro y con el Plan de Atención a la Diversidad, al promover metodologías inclusivas, el uso de herramientas digitales accesibles y la diversificación de agrupamientos y tareas.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775672322761-pbkhovrj4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La SdA “Escapa de la gráfica” se vincula con el Plan de Digitalización del Centro y con el Plan de Atención a la Diversidad, al promover metodologías inclusivas, el uso de herramientas digitales accesibles y la diversificación de agrupamientos y tareas.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1775672343760-49whcy7c5</odePageId>
+  <odeParentPageId>576c2a2f-a13c-4840-81f3-2ae8c1c239c6</odeParentPageId>
+  <pageName>Actividades complementarias y extraescolares</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1775672343760-49whcy7c5</odePageId>
+      <odeBlockId>block-1775672344945-2q6apbi3k</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1775672343760-49whcy7c5</odePageId>
+          <odeBlockId>block-1775672344945-2q6apbi3k</odeBlockId>
+          <odeIdeviceId>idevice-1775672344943-qjjijblem</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Como actividad complementaria, se podrá proponer la realización voluntaria de retos adicionales de interpretación de gráficas mediante recursos digitales, así como la participación en actividades de refuerzo o ampliación utilizando plataformas interactivas.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775672344943-qjjijblem","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Como actividad complementaria, se podrá proponer la realización voluntaria de retos adicionales de interpretación de gráficas mediante recursos digitales, así como la participación en actividades de refuerzo o ampliación utilizando plataformas interactivas.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1775672431497-s4c6nmqwp</odePageId>
+  <odeParentPageId>576c2a2f-a13c-4840-81f3-2ae8c1c239c6</odeParentPageId>
+  <pageName>Atribución y descarga</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Atribución y descarga</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1775672431497-s4c6nmqwp</odePageId>
+      <odeBlockId>block-1775672711483-xc0fw7zf5</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1775672431497-s4c6nmqwp</odePageId>
+          <odeBlockId>block-1775672711483-xc0fw7zf5</odeBlockId>
+          <odeIdeviceId>idevice-1775672711480-f818lm39k</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Atribución y licencia </span></span></p>
+<p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Este recurso educativo abierto ha sido elaborado con la aplicación eXeLearning. </span></span></p>
+<p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Autoría: Elaboración propia. </span></span></p>
+<p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Licencia: Creative Commons Reconocimiento – Compartir Igual 4.0 (CC BY-SA 4.0). </span></span></p>
+<p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Se permite la reutilización, adaptación y redistribución del recurso, siempre que se reconozca la autoridad y se comparta bajo la misma licencia.</span></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775672711480-f818lm39k","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Atribución y licencia </span></span></p>\n<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Este recurso educativo abierto ha sido elaborado con la aplicación eXeLearning. </span></span></p>\n<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Autoría: Elaboración propia. </span></span></p>\n<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Licencia: Creative Commons Reconocimiento – Compartir Igual 4.0 (CC BY-SA 4.0). </span></span></p>\n<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Se permite la reutilización, adaptación y redistribución del recurso, siempre que se reconozca la autoridad y se comparta bajo la misma licencia.</span></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1775672431497-s4c6nmqwp</odePageId>
+      <odeBlockId>block-1775672735248-90yp3ijwl</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1775672431497-s4c6nmqwp</odePageId>
+          <odeBlockId>block-1775672735248-90yp3ijwl</odeBlockId>
+          <odeIdeviceId>idevice-1775672735247-ufx05jhu4</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Información general sobre este recurso educativo</span></span></caption>
+<tbody>
+<tr>
+<th><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Título</span></span></th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Escapa de la gráfica</span></td>
+</tr>
+<tr>
+<th><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Descripción</span></span></th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">-</span></td>
+</tr>
+<tr>
+<th><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Autoría</span></span></th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">-</span></td>
+</tr>
+<tr>
+<th><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Licencia</span></span></th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Este contenido fue creado con </span></span><a href="https://exelearning.net/"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">eXeLearning</span></span></a><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"> , el editor libre y de fuente abierta diseñado para crear recursos educativos.</span></span></p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
